@@ -1,0 +1,12 @@
+import React from 'react';
+import {View} from 'react-native';
+
+export default Center = (props) => {
+    return (
+        <View style={{
+            justifyContent: 'center', 
+            alignItems: 'center',
+            flexDirection: props.flexDirection || 'row',
+        }}>{props.children}</View>
+    );
+}
